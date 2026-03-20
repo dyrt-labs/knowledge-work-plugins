@@ -384,6 +384,60 @@ Competitive intel gets stale. Recommended refresh:
 
 ---
 
+## Dyrt Competitive Landscape
+
+### Primary Competitors (Traditional Haulers)
+
+| Competitor | Type | Key Weakness |
+|-----------|------|--------------|
+| **Republic Services** | National hauler | No transparency, hidden fees, long-haul to distant landfills, no data layer |
+| **Waste Management Inc** | National hauler | Opaque pricing, no per-pound billing, no diversion data, multi-year lock-in contracts |
+| **Athens Services** | Regional (SoCal) | No clean bin swap, limited diversion reporting, inconsistent pickup quality |
+| **EDCO** | Regional (SoCal) | Residential-focused, limited commercial organic processing, no tech platform |
+| **GFL Environmental** | National (Canadian) | Aggressive M&A but poor integration, inconsistent service, no local processing |
+
+### Secondary Competitors
+
+| Competitor | Type | Key Weakness |
+|-----------|------|--------------|
+| **Doing nothing** (landfill) | Status quo | SB 1383 fines up to $500/day per violation, LEAs actively enforcing since 2024 |
+| **In-house composting** | DIY | Expensive, requires space + permits + staff, doesn't scale, no compliance documentation |
+| **CommanderAI** | Startup | Software-only, no actual processing, no trucks, no bins — just a dashboard |
+
+### Dyrt Advantages (What We Win On)
+
+| Advantage | Detail |
+|-----------|--------|
+| **Local processing** | Vernon facility, 3.5 miles from DTLA — competitors long-haul 100+ miles |
+| **Per-pound pricing** | Transparent, no hidden fees — competitors use opaque flat rates |
+| **Data layer** | Real-time waste tracking, diversion reporting, contamination metrics |
+| **99% diversion rate** | Industry average is ~30% — Dyrt processes locally, not landfilling |
+| **Clean bin swap** | Fresh bins every pickup — competitors leave dirty bins that smell |
+| **No long-term contracts** | Month-to-month available — competitors lock you in for 3-5 years |
+| **Compliance documentation** | Automated SB 1383 reporting for LEA audits |
+
+### Landmine Questions (Plant These in Deals)
+
+1. "Can you tell me exactly where your organic waste goes after pickup? What facility, and how far?"
+2. "What's your actual diversion rate? Can you show me the data?"
+3. "How do you handle contamination reporting for SB 1383 compliance?"
+4. "What does your per-pound pricing look like? Or is it a flat monthly fee regardless of volume?"
+5. "When was the last time they swapped your bins for clean ones?"
+6. "What's the contract term? Can you go month-to-month?"
+
+### Talk Tracks
+
+**When Republic/WM comes up early:**
+"Great companies for general waste. For organics specifically, the question is: where does it actually go? Most national haulers truck it 100+ miles to a regional facility. We process locally in Vernon — 3.5 miles from downtown. That matters for cost, carbon footprint, and actual diversion rates."
+
+**When prospect says 'we already have a hauler':**
+"Most of our customers kept their hauler for trash and recycling. We handle organics specifically — it's a different operation. The free audit usually shows 30-40% cost savings on the organic stream alone."
+
+**When price is the objection:**
+"We price per pound, so you only pay for what you generate. Most haulers charge a flat monthly fee whether your bins are full or empty. Our customers typically save 20-35% once they see the per-pound math."
+
+---
+
 ## Tips for Better Intel
 
 1. **Be honest about weaknesses** — Credibility comes from acknowledging where competitors are strong

@@ -111,9 +111,45 @@ When a chart would communicate results more effectively than a table:
 /analyze Prepare a data quality assessment of our customer table -- completeness, consistency, and any issues we should address.
 ```
 
+## Dyrt Analysis Context
+
+### Common Analyses
+| Analysis | Database | Key Query |
+|----------|----------|-----------|
+| **Pipeline velocity** | Ops | Average days per stage by deal type |
+| **Rep productivity** | Ops | Activities per week per rep (calls, emails, meetings) |
+| **Win rate by type** | Ops | closed_won / (closed_won + closed_lost) grouped by `types` |
+| **Stale deal aging** | Ops | Days since last activity for non-closed deals |
+| **Email campaign performance** | Ops | Open/reply rates from `email_outreach` + views `v_email_analytics`, `v_email_by_rep`, `v_email_weekly` |
+| **Pickup volume** | Prod | Daily/weekly bin_scans where scan_type = 'pickup' |
+| **Weight collected** | Prod | SUM(net_weight) from weigh_ins by time period |
+| **Diversion rate** | Prod | Weight diverted vs total weight processed |
+| **Revenue by customer** | Prod | Invoice totals grouped by company |
+
+### Key Metrics
+- **MRR** (Monthly Recurring Revenue) — per deal and aggregate, from `sales_pipeline.mrr`
+- **Deal count by stage** — from `v_pipeline_summary` or direct query
+- **Diversion rate** — percentage of waste diverted from landfill (target: 99%)
+- **Pickup count** — daily/weekly from `bin_scans`
+- **Weight collected** — from `weigh_ins.net_weight` (in lbs)
+- **Activity velocity** — activities per rep per week from `sales_activities`
+
+### Two Databases
+Always check which database to query:
+- **Production DB** (`query_database`): Operational data — bins, routes, pickups, weigh-ins, invoices
+- **Ops DB** (`query_ops_database`): Sales CRM — pipeline, activities, reminders, leads, email outreach
+
+### Sales Team for Rep-Level Analysis
+- Anthony, Nick (collection/enterprise sales)
+- Luis (farm/feedstock)
+- Lee (CEO, sees all)
+
+---
+
 ## Tips
 
 - Be specific about time ranges, segments, or metrics when possible
 - If you know the table names, mention them to speed up the process
+- Always determine which database to query — prod for operations, ops for sales
 - For complex questions, Claude may break them into multiple queries
 - Results are always validated before presentation -- if something looks off, Claude will flag it

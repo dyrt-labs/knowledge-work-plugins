@@ -318,8 +318,37 @@ When exploring an unfamiliar data environment:
 4. Map the transformation chain from raw data to analytical tables
 5. Note where data is enriched, filtered, or aggregated
 
+## Dyrt Data Context
+
+### Key Tables to Profile
+
+| Table | Database | Approx Rows | Notes |
+|-------|----------|-------------|-------|
+| `sales_pipeline` | Ops | ~868 active deals | Main CRM table. ~579 stale deals from Copper import need triage |
+| `sales_activities` | Ops | Growing | Activity log. Sources: `slack_bot`, `crm_dashboard`, `claude` |
+| `sales_reminders` | Ops | Growing | Follow-up tasks with due dates |
+| `bin_scans` | Prod | Large | Every pickup/delivery event |
+| `weigh_ins` | Prod | Large | Weight data at processing facility |
+| `waste_entries` | Prod | Large | Waste stream categorization |
+| `lea_contacts` | Ops | 544 | CalRecycle LEA staff across 70 CA agencies |
+| `email_outreach` | Ops | Growing | Email campaign tracking |
+
+### Known Data Quality Issues
+- **Copper CRM import**: ~579 deals imported from Copper are stale and need manual triage (missing contact info, outdated stages)
+- **Lead backlog**: ~13,800 leads in the system needing segmentation and scoring
+- **Missing contact data**: Some pipeline deals are missing `contact_email` and/or `contact_phone`
+- **MRR gaps**: Some deals have NULL `mrr` values — can't forecast without estimates
+- **Activity sources**: Mix of `slack_bot`, `crm_dashboard`, and `claude` sources — check `source` column when analyzing activity patterns
+
+### Two Databases
+- **Production DB** (`query_database`): Read-only operational data
+- **Ops DB** (`query_ops_database`): Sales CRM data (read/write)
+
+---
+
 ## Tips
 
 - For very large tables (100M+ rows), profiling queries use sampling by default -- mention if you need exact counts
 - If exploring a new dataset for the first time, this command gives you the lay of the land before writing specific queries
+- Always check which database the table lives in — prod vs ops
 - The quality flags are heuristic -- not every flag is a real problem, but each is worth a quick look

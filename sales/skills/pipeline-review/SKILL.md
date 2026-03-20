@@ -228,9 +228,53 @@ You can tell me to weight differently: "Focus on big deals over soon deals" or "
 
 ---
 
+## Dyrt Pipeline Context
+
+### Pipeline Stages
+`prospect` -> `outreach` -> `discovery` -> `proposal` -> `negotiation` -> `closed_won` / `closed_lost` / `churned`
+
+### Deal Types
+Collection, Feedstock, Biodigestor, Logistics, Enterprise, Rolloff Amigo, PR, Government
+
+### CRM Views (Supabase Ops DB)
+| View | Purpose |
+|------|---------|
+| `v_active_pipeline` | All non-closed deals |
+| `v_stale_deals` | Deals with no activity past threshold |
+| `v_daily_priorities` | Today's top deals needing action |
+| `v_pipeline_summary` | Stage counts and MRR totals |
+| `v_won_deals` | Closed-won deals for win analysis |
+
+### MCP Tools (dyrt-sales-crm)
+- `get_my_pipeline` — Pull a rep's active deals
+- `get_stale_deals` — Deals past activity threshold
+- `search_deals` — Search by company, type, stage, etc.
+- `get_pipeline_summary` — Aggregate stage/MRR breakdown
+
+### Risk Signals
+- No activity in **7+ days** (active stages) or **14+ days** (prospect stage)
+- Missing contact email or phone number
+- Missing MRR estimate (can't forecast without it)
+- Deal in discovery 30+ days with no site visit scheduled
+
+### Sales Team
+| Rep | Focus |
+|-----|-------|
+| Anthony | Collection, Enterprise |
+| Nick | Collection, Logistics |
+| Luis | Feedstock, Farm/Dairy |
+| Lee | CEO — full team overview |
+
+### Stale Deal Thresholds
+- **Active stages** (outreach through negotiation): 7 days no activity
+- **Prospect stage**: 14 days no activity
+- **Post-Copper cleanup**: ~579 stale deals imported from Copper CRM still need triage
+
+---
+
 ## If CRM Connected
 
-- I'll pull your pipeline automatically
+- I'll pull your pipeline automatically via `get_my_pipeline` and `get_stale_deals`
 - Update records with new close dates, stages, next steps
 - Create follow-up tasks
 - Track hygiene improvements over time

@@ -354,32 +354,66 @@ IF warm intro possible:
 
 ---
 
-## Company Configuration [CUSTOMIZE]
+## Dyrt Outreach Context
+
+### Before Drafting
+When CRM is connected, always use `search_deals` to check if the prospect is already in the pipeline. Don't cold-email an existing deal.
+
+### Core Positioning
+Dyrt is NOT a hauler. Never position as a waste hauler. Dyrt is a:
+- **Compliance layer** (SB 1383 organic waste diversion)
+- **Cost reduction platform** (per-pound pricing, no hidden fees)
+- **Data platform** (real-time waste tracking, diversion reporting)
+- **Local processor** (Vernon facility, 3.5 miles from DTLA — not 100+ mile long-haul)
+
+### Outreach Rules
+- **Never quote pricing** in cold outreach — push for a site visit or free waste audit
+- **SB 1383 is the closer, not the opener.** Lead with cost or operational pain, then reveal the compliance angle
+- **The audit is the core sales tool** — 7-14 day free waste assessment with data report
+
+### Vertical-Specific Angles
+| Vertical | Lead With | Avoid |
+|----------|-----------|-------|
+| Hotels | Clean kitchens, guest experience, sustainability branding | Technical compliance jargon |
+| Distributors | Margin protection, waste-as-cost problem | Environmental guilt |
+| Venues | Event logistics, same-day pickup, no overflow | Long contracts |
+| Government | Compliance partnerships, data for reporting | Selling against incumbents |
+| PR/Media | Story angles, sustainability narrative, pilot results | Hard sales pitch |
+| Restaurants | Kitchen simplicity, clean bin swap, no smell | Complex pricing |
+
+### Proof Points (Use These)
+- **JW Marriott**: 40,000 lbs diverted in 14 days during pilot
+- **Hotel Indigo**: 100% diversion rate achieved
+- **Honda Center**: $18,500 annual savings vs previous hauler
+- **99% diversion rate** across all active accounts (vs industry avg ~30%)
+
+### CTA Options
+- Default: "Worth a 15-min call to see if a free waste audit makes sense?"
+- Softer: "Open to a quick site walk-through? No commitment."
+- Specific: "Can I send over results from a similar [vertical] pilot?"
+
+### Follow-up Cadence
+- Day 3: New angle (cost if you led with compliance, or vice versa)
+- Day 7: Share a relevant case study or pilot result
+- Day 14: Break-up email with compliance urgency (SB 1383 fines up to $500/day)
+
+## Company Configuration
 
 ```markdown
 ## Outreach Settings
 
-- My name: [Your Name]
-- My title: [Your Title]
-- My company: [Company Name]
-- Value prop: [One sentence - what you help with]
-
-## Signature
-[Your preferred email signature]
+- My company: The Dyrt
+- Value prop: Local organic waste processing with real-time data — cut costs, hit 99% diversion, stay SB 1383 compliant.
 
 ## Proof Points
-- [Customer 1]: [Result]
-- [Customer 2]: [Result]
-- [Customer 3]: [Result]
-
-## CTA Options
-- Default: "Worth a 15-min call?"
-- Softer: "Open to learning more?"
-- Specific: "Can I send over a quick demo?"
+- JW Marriott: 40,000 lbs diverted in 14 days
+- Hotel Indigo: 100% diversion rate
+- Honda Center: $18,500 annual savings
 
 ## Tone
-- [Professional / Casual / Direct]
-- Industry-specific language: [Yes/No]
+- Professional but direct
+- Industry-specific language: Yes (waste management, diversion, SB 1383)
+- Never use guilt or environmental shaming
 ```
 
 ---

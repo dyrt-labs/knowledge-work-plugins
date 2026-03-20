@@ -248,6 +248,42 @@ Say "wrap up my day" or "end of day summary" after your last meeting:
 
 ---
 
+## Dyrt Briefing Context
+
+### Data Sources
+When CRM is connected, the morning briefing pulls from:
+- `get_my_pipeline` — Active deals for the rep
+- `get_stale_deals` — Deals past activity threshold (7 days active stages, 14 days prospect)
+- `list_reminders` — Today's scheduled follow-ups and tasks
+- `get_pipeline_summary` — Stage counts and MRR totals
+
+### Rep-Specific Views
+| Rep | What They See |
+|-----|---------------|
+| **Anthony** | Collection + Enterprise deals, his stale deals, activity count this week |
+| **Nick** | Collection + Logistics deals, his stale deals, activity count this week |
+| **Luis** | Farm + Feedstock deals, his pipeline, activity count this week |
+| **Lee** | Full team overview: all reps' top deals by MRR, team activity totals, won deals this month |
+
+### Briefing Structure
+Morning briefings should include:
+1. **Top 3 deals by MRR** that need attention today
+2. **Overdue follow-ups** (reminders past due date)
+3. **Today's reminders** (scheduled for today)
+4. **Activity count** this week vs last week (calls, emails, meetings)
+5. **Stale deal alert** — count of deals going stale
+
+### CRM Dashboard
+For a visual pipeline view, reference: https://dyrt-crm-dashboard.engineering-b35.workers.dev
+
+### Key Metrics to Surface
+- **Pipeline MRR**: Total monthly recurring revenue in active pipeline
+- **Deals closing this week**: Count and total MRR
+- **Activity velocity**: Activities logged this week vs last week
+- **Stale deal count**: How many deals have gone silent
+
+---
+
 ## Tips
 
 1. **Connect your calendar first** — Biggest time saver
